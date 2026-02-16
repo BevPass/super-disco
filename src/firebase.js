@@ -6,12 +6,12 @@ import { getAuth } from "firebase/auth";
 // TODO: Replace the following with your app's Firebase project configuration
 // See: https://firebase.google.com/docs/web/setup#config-object
 const firebaseConfig = {
-    apiKey: "YOUR_API_KEY",
-    authDomain: "YOUR_PROJECT_ID.firebaseapp.com",
-    projectId: "YOUR_PROJECT_ID",
-    storageBucket: "YOUR_PROJECT_ID.firebasestorage.app",
-    messagingSenderId: "YOUR_MESSAGING_SENDER_ID",
-    appId: "YOUR_APP_ID"
+    apiKey: "AIzaSyCqR9o_Ja6VJaGPpF7hyhANEHdRekSgPSc",
+    authDomain: "bevpass-cc305.firebaseapp.com",
+    projectId: "bevpass-cc305",
+    storageBucket: "bevpass-cc305.firebasestorage.app",
+    messagingSenderId: "108671086710",
+    appId: "1:108671086710:web:1234567890abcdef"
 };
 
 // Initialize Firebase
