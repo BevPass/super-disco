@@ -1,0 +1,15 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /products/{productId} {
+      allow read: if true;
+      allow write: if request.auth != null && request.auth.uid == resource.data.producer_id;
+      // Allow create if auth matches the producer_id in the new document
+      allow create: if request.auth != null && request.auth.uid == request.resource.data.producer_id; 
+      // Note: For prototype with Cloud Function creating the doc, we might need to be careful.
+      // The Cloud Function uses Admin SDK which bypasses rules.
+      // The ProducerDashboard uses client SDK to update 'status' to 'verified'.
+    }
+  }
+}
